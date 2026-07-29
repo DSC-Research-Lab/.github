@@ -1,12 +1,12 @@
 # DSC Research Lab
 
-Research group at **School of Mathematical Sciences, Tribhuvan University**, studying pharmaceutical supply chain optimization and health systems analytics in Nepal.
+Research group at **School of Mathematical Sciences, Tribhuvan University**
 
 ## What We Do
 
-- **Forecast** essential medicine demand in resource-constrained health systems
-- **Model** inventory and distribution decisions under uncertainty  
-- **Validate** methods on real Nepal health data
+- **Forecast**
+- **Model**  
+- **Validate** 
 
 ## Tools
 
