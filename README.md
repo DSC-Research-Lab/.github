@@ -10,7 +10,7 @@ Research group at **School of Mathematical Sciences, Tribhuvan University**, stu
 
 ## Tools
 
-Python · pandas · statsmodels · scikit-learn · R · Zotero
+Python · pandas · statsmodels · scikit-learn · R · Zotero · ggplot2
 
 ## Contact
 
